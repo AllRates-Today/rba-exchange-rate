@@ -32,29 +32,29 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-30 by Reserve Bank of Australia — 20 rates. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-01 by Reserve Bank of Australia — 20 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CAD | reference | 0.9468 |
-| AUD | CHF | reference | 0.5562 |
-| AUD | CNY | reference | 4.4201 |
-| AUD | EUR | reference | 0.6082 |
-| AUD | GBP | reference | 0.5074 |
-| AUD | HKD | reference | 5.203 |
-| AUD | IDR | reference | 12216 |
-| AUD | INR | reference | 61.61 |
-| AUD | JPY | reference | 105.94 |
-| AUD | KRW | reference | 883.15 |
-| AUD | MYR | reference | 2.7386 |
-| AUD | NZD | reference | 1.2178 |
-| AUD | PGK | reference | 2.991 |
-| AUD | PHP | reference | 42.34 |
-| AUD | SGD | reference | 0.857 |
-| AUD | THB | reference | 22.48 |
-| AUD | TWD | reference | 21.89 |
-| AUD | USD | reference | 0.6643 |
-| AUD | VND | reference | 17175 |
+| AUD | CAD | reference | 0.9473 |
+| AUD | CHF | reference | 0.5585 |
+| AUD | CNY | reference | 4.4172 |
+| AUD | EUR | reference | 0.6097 |
+| AUD | GBP | reference | 0.5088 |
+| AUD | HKD | reference | 5.2032 |
+| AUD | IDR | reference | 12210 |
+| AUD | INR | reference | 60.91 |
+| AUD | JPY | reference | 106.05 |
+| AUD | KRW | reference | 879.7 |
+| AUD | MYR | reference | 2.741 |
+| AUD | NZD | reference | 1.2222 |
+| AUD | PGK | reference | 2.9896 |
+| AUD | PHP | reference | 42.32 |
+| AUD | SGD | reference | 0.8566 |
+| AUD | THB | reference | 22.49 |
+| AUD | TWD | reference | 21.83 |
+| AUD | USD | reference | 0.664 |
+| AUD | VND | reference | 17209 |
 | AUD | XDR | reference | 0.4951 |
 
 </details>
